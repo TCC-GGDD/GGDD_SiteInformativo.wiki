@@ -24,6 +24,16 @@
 <div class = 'ex'>
 ```
 
+- Nomes de <i>class</i> devem estar totalmente em minúsculo.
+```html 
+<div class="imgprincipal">
+``` 
+&nbsp;&nbsp;&nbsp;&nbsp;e não
+
+```html 
+<div class = "imgPrincipal">
+```
+
 
 ### CSS
 - Adicionar espaço entre seletor e "{".
