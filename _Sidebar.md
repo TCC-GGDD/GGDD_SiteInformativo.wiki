@@ -9,4 +9,4 @@ ___
 - [[:pencil: Folha de Estilo | Folhas-de-Estilo]]
 
 ### Sprints
-- [[:pencil: Sprint 1 | Sprint-1]]
+- [[:clipboard: Sprint 1 | Sprint-1]]
