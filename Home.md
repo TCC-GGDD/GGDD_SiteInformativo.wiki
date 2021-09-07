@@ -1,4 +1,4 @@
-<p align="justify">Bem vindos a Wiki do site do informativo para o GGDD, o modelo de <i>Game Design Document</i>(GDD) proposto para TCC da Universidade de Brasília(UnB) campus Gama(FGA).</p>
+<p align="justify">Bem vindos a <i>Wiki</i> do <i>site</i> informativo para o GGDD, o modelo de <i>Game Design Document</i>(GDD) proposto para TCC da Universidade de Brasília(UnB) campus Gama(FGA).</p>
 
 ### Equipe
 ||Nome|Email|Github
