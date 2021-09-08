@@ -11,7 +11,8 @@
 - Período: 06/09 - 19/09
 
 ## 2. _Sprint_ Backlog
-
+- Desenvolver modelo inicial da tela principal;
+- Desenvolver tela de Sobre;
 
 
 ## 3. Resultados da _Sprint_
@@ -20,7 +21,8 @@
 
 Tarefas|Status
 --|--
---- | ---
+Desenvolver modelo inicial da tela principal | ---
+Desenvolver tela de Sobre | ---
 
 
 
