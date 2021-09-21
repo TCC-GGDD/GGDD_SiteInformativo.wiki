@@ -11,7 +11,8 @@
 - Período: 20/09 - 03/10
 
 ## 2. _Sprint_ Backlog
-
+- Desenvolver tela de Proposta
+- Desenvolver tela de Sobre
 
 
 ## 3. Resultados da _Sprint_
@@ -20,7 +21,8 @@
 
 Tarefas|Status
 --|--
---- | ---
+Desenvolver tela de Proposta | ---
+Desenvolver tela de Sobre | ---
 
 
 
