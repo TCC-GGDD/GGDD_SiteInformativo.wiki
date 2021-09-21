@@ -11,3 +11,4 @@ ___
 ### Sprints
 - [[:clipboard: Sprint 1 | Sprint-1]]
 - [[:clipboard: Sprint 2 | Sprint-2]]
+- [[:clipboard: Sprint 3 | Sprint-3]]
