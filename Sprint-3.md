@@ -21,11 +21,12 @@
 
 Tarefas|Status
 --|--
-Desenvolver tela de Proposta | ---
-Desenvolver tela de Sobre | ---
-
-
+Desenvolver tela de Proposta | Não concluído
+Desenvolver tela de Sobre | Concluído
+Preencher conteúdo da tela de Sobre | Concluído
+Preencher conteúdo da tela de Download | Concluído
+Preencher conteúdo da tela principal | Concluído
 
 
 ### 3.2 Retrospectiva
-<p align="justify"></p>
+<p align="justify">Nessa <i>sprint</i>, a maioria das atividades propostas foram cumpridas, menos o desenvolvimento da tela de Proposta que ainda não foi concluído, devido que ao final da <i>sprint</i> foi dado um maior enfoque na escrita da monografia afetando a realização dessa <i>issue</i>.</p>
