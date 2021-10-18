@@ -11,7 +11,8 @@
 - Período: 18/10 - 31/10
 
 ## 2. _Sprint_ Backlog
-- 
+- Desenvolver tela de Proposta
+- Implementar download via formulário
 
 
 ## 3. Resultados da _Sprint_
@@ -20,7 +21,8 @@
 
 Tarefas|Status
 --|--
----| ---
+Desenvolver tela de Proposta | ---
+Implementar download via formulário | ---
 
 
 ### 3.2 Retrospectiva
