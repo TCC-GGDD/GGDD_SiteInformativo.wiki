@@ -24,4 +24,4 @@ Tarefas|Status
 
 
 ### 3.2 Retrospectiva
-<p align="justify"></p>
+<p align="justify">Devido a questões relativas à escrita da monografia, nesta <i>sprint</i> não foi realizada nenhuma atividade de desenvolvimento.</p>
