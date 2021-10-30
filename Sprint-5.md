@@ -26,4 +26,4 @@ Implementar download via formulário | Concluído
 
 
 ### 3.2 Retrospectiva
-<p align="justify"></p>
+<p align="justify">Nessa <i>sprint</i>, foram finalizadas as questões referente em relação ao site, permitindo assim que ele pudesse ser disponibilizado para o público.</p>
