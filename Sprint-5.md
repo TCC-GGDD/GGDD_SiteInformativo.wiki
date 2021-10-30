@@ -21,8 +21,8 @@
 
 Tarefas|Status
 --|--
-Desenvolver tela de Proposta | ---
-Implementar download via formulário | ---
+Desenvolver tela de Proposta | Concluído
+Implementar download via formulário | Concluído
 
 
 ### 3.2 Retrospectiva
