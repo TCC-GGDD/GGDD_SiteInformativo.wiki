@@ -2,7 +2,7 @@
 
 ___
 
-﻿<h2 align="center">Navegue por aqui</h2>
+﻿<p align="center">Navegue por aqui</p>
 ___
 
 - [[:pencil: Folha de Estilo | Folhas-de-Estilo]]
