@@ -1,10 +1,5 @@
 ﻿<h1 align="center">GGDD</h1>
 
-___
-
-﻿<p align="center">Navegue por aqui</p>
-___
-
 - [[:pencil: Folha de Estilo | Folhas-de-Estilo]]
 
 ### Sprints
