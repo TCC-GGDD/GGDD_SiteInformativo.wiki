@@ -2,8 +2,7 @@
 
 ___
 
-IMAGEM SHOL
-
+# GGDD
 ___
 
 - [[:pencil: Folha de Estilo | Folhas-de-Estilo]]
