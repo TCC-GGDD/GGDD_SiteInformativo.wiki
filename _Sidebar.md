@@ -2,7 +2,7 @@
 
 ___
 
-# GGDD
+﻿<h2 align="center">Navegue por aqui</h2>
 ___
 
 - [[:pencil: Folha de Estilo | Folhas-de-Estilo]]
